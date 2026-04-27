@@ -1,13 +1,23 @@
-**DeltAI wiki**
+[Home](Home)
 
-- [Home](Home)
+### Getting started
+
 - [Installation](Installation)
-- [Architecture](Architecture)
 - [Configuration](Configuration)
+
+### Design
+
+- [Architecture](Architecture)
+
+### Using deltai
+
 - [CLI and terminal](CLI-and-terminal)
-- [Arch Update Guard](Arch-Update-Guard)
 - [Tools and API surface](Tools-and-API-surface)
 
-**Main repository**
+### Extensions
 
-- [deltai on GitHub](https://github.com/Reconnecting18/deltai)
+- [Arch Update Guard](Arch-Update-Guard)
+
+---
+
+[Source repository](https://github.com/Reconnecting18/deltai)
