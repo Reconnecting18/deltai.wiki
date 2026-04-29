@@ -25,7 +25,7 @@ DeltAI is the open, user-controlled counterpart to closed assistants: it runs in
 | **Arch Update Guard** | Core module: Arch news/RSS, pacman evidence, snapshots, diffs, rollback planning — HTTP under `/arch-guard/` (see [[Arch-Update-Guard]]). |
 | **Extensions** | Autoloaded under `project/extensions/`: extra routes (`/ext/<name>/…`), tools, startup hooks. Examples: [server network](https://github.com/Reconnecting18/deltai/tree/main/project/extensions/server_network), optional training. |
 | **Optional training** | QLoRA, adapters, distillation — behind flags and `project/extensions/training/`. |
-| **Desktop shell** | Optional Electron app under `app/` (not required for the server). |
+| **Terminal** | `deltai` / `deltai status` for system health; primary interface is CLI + `project/` HTTP API. |
 
 ---
 
