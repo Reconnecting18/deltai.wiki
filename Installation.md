@@ -71,7 +71,7 @@ Override socket paths with `DELTA_DAEMON_SOCKET` / `DELTA_IPC_SOCKET` if needed.
 
 ## 5. After install
 
-- Run verification from `project/` with venv active: `python tests/verify_full.py` (and stress/resource suites if you change core behavior) — see [AGENTS.md](https://github.com/Reconnecting18/deltai/blob/main/AGENTS.md) in the repo.
+- Run verification from `project/` with venv active: `python tests/verify_full.py` (and stress/resource suites if you change core behavior) — see [AGENTS.md](https://github.com/Reconnecting18/deltai/blob/main/AGENTS.md) and [CLAUDE.md](https://github.com/Reconnecting18/deltai/blob/main/CLAUDE.md) in the repo.
 - For Arch-specific update tooling, see [[Arch-Update-Guard]] (requires the **project** server for HTTP routes, and the `arch-update-guard` console script for CLI parity).
 
 Related: [[Configuration]], [[Architecture]], [[CLI-and-terminal]]

@@ -38,7 +38,17 @@ DeltAI is the open, user-controlled counterpart to closed assistants: it runs in
 - [[Arch-Update-Guard]] — CLI, HTTP API, and LLM tool names
 - [[Tools-and-API-surface]] — Tool catalog overview, `POST /chat` stream, `POST /ingest`
 
-**Upstream repo:** [Reconnecting18/deltai](https://github.com/Reconnecting18/deltai) — for full operator docs see `CLAUDE.md` and `README.md` in the tree.
+**Upstream repo:** [Reconnecting18/deltai](https://github.com/Reconnecting18/deltai).
+
+**For AI coding agents (Claude Code, Cursor, Copilot, OpenAI Codex, etc.):**
+
+- [`AGENTS.md`](https://github.com/Reconnecting18/deltai/blob/main/AGENTS.md) — short cross-tool onboarding (paths, boundaries, verify commands).
+- [`CLAUDE.md`](https://github.com/Reconnecting18/deltai/blob/main/CLAUDE.md) — full architecture, file map, stream protocol, dev workflow.
+- [`.cursor/rules/`](https://github.com/Reconnecting18/deltai/tree/main/.cursor/rules) — Cursor-specific project rules.
+- [`.claude/settings.json`](https://github.com/Reconnecting18/deltai/blob/main/.claude/settings.json) — Claude Code permissions/allow-list.
+- [`SECURITY.md`](https://github.com/Reconnecting18/deltai/blob/main/SECURITY.md) — posture, scope, vulnerability reporting.
+
+For day-to-day operator docs see `README.md` plus the `docs/` tree in the source repository.
 
 ---
 
